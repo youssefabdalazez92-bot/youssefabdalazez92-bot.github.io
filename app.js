@@ -1,5 +1,4 @@
 const projects = [
-  {title:"Website Promotional Video",category:"Marketing & UGC",type:"Brand / Website Video",id:"17GrshMKTShKhRypMUbmisd5ACoeXHWMe"},
   {title:"Motion Graphics Showcase",category:"Marketing & UGC",type:"Motion Graphics",id:"1AC5g2gVyAzDTTNMeX5pozDOke_PpwOAQ"},
   {title:"Brand Marketing Video",category:"Marketing & UGC",type:"Marketing Video",id:"1PMs4ag3bWoUuD67SFjkXzpzLrrIT50Gt"},
   {title:"Marketing Campaign Video",category:"Marketing & UGC",type:"Marketing Video",id:"1ODjY8ti2oP5ukcFAgetpMdVCH5n3KeIo"},
@@ -130,6 +129,7 @@ function openVideo(id, title, provider = "drive", orientation = "landscape") {
     player.style.display = "none";
     if (mp4) {
       mp4.style.display = "block";
+      mp4.poster = `https://drive.google.com/thumbnail?id=${encodeURIComponent(id)}&sz=w1200`;
       mp4.src = `https://drive.google.com/uc?export=download&id=${encodeURIComponent(id)}`;
       mp4.load();
       const playPromise = mp4.play();
