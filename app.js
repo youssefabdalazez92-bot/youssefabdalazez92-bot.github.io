@@ -120,22 +120,11 @@ function openVideo(id, title, provider = "drive", orientation = "landscape") {
   modalInner.classList.toggle("portrait", orientation === "portrait");
 
   const mp4 = document.getElementById("mp4player");
-  if (provider === "youtube") {
-    if (mp4) { mp4.pause(); mp4.removeAttribute("src"); mp4.style.display = "none"; }
-    player.style.display = "block";
-    player.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0`;
-  } else {
-    player.src = "";
-    player.style.display = "none";
-    if (mp4) {
-      mp4.style.display = "block";
-      mp4.poster = `https://drive.google.com/thumbnail?id=${encodeURIComponent(id)}&sz=w1200`;
-      mp4.src = `https://drive.google.com/uc?export=download&id=${encodeURIComponent(id)}`;
-      mp4.load();
-      const playPromise = mp4.play();
-      if (playPromise) playPromise.catch(() => {});
-    }
-  }
+  if (mp4) { mp4.pause(); mp4.removeAttribute("src"); mp4.style.display = "none"; }
+  player.style.display = "block";
+  player.src = provider === "youtube"
+    ? `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0`
+    : `https://drive.google.com/file/d/${encodeURIComponent(id)}/preview`;
 
   modal.classList.add("open");
   document.body.style.overflow = "hidden";
