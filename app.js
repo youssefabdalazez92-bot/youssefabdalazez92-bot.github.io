@@ -6,7 +6,7 @@ const projects = [
   {title:"Commercial Promotional Video",category:"Marketing & UGC",type:"Commercial Edit",id:"18H5ahyhk0mpRVglbJa2CTAIfZ0aVN-Rh"},
   {title:"BAIC Automotive Commercial",category:"Automotive",type:"Automotive Commercial",id:"1w3nQW4XlAAwfU43AK-vB9lOuRdWewh4N"},
   {title:"Automotive Storytelling Reel",category:"Automotive",type:"Automotive Reel",id:"1s2-d9taKbEjVim5l29E80HgwQSOwX_2N"},
-  {title:"Physiotherapy – Clinic Introduction",category:"Medical & Lifestyle",type:"Medical Video",id:"18vcgeWGcvyt6OhSNdmyzXy6IJPPFSIvF"},
+  {title:"Physiotherapy – Clinic Introduction",category:"Medical & Lifestyle",type:"Medical Video",id:"18vcgeWGcvyt6OhSNdmyzXy6IJPPFSIvF",youtubeId:"CdisoZ76bSY"},
   {title:"Fitness Video Edit",category:"Medical & Lifestyle",type:"Fitness Video",id:"1VVsd3ou-KZEFamRKk26uYSsrPBK_owG8"}
 ];
 
@@ -48,10 +48,10 @@ function renderFilters() {
 function projectCard(project, index, featured = false) {
   const safeTitle = escapeHTML(project.title);
   const isFeatured = featured || featuredIds.includes(project.id);
-  const thumbnail = `https://drive.google.com/thumbnail?id=${encodeURIComponent(project.id)}&sz=w1200`;
+  const thumbnail = project.youtubeId ? `https://img.youtube.com/vi/${project.youtubeId}/hqdefault.jpg` : `https://drive.google.com/thumbnail?id=${encodeURIComponent(project.id)}&sz=w1200`;
   const orientation = "portrait";
   return `<article class="project">
-    <button class="thumb" data-id="${project.id}" data-title="${safeTitle}" data-orientation="${orientation}" aria-label="Play ${safeTitle}" type="button">
+    <button class="thumb" data-id="${project.id}" data-title="${safeTitle}" data-orientation="${orientation}" ${project.youtubeId ? `data-youtube-id="${project.youtubeId}"` : ""} aria-label="Play ${safeTitle}" type="button">
       <img src="${thumbnail}" alt="${safeTitle} preview" loading="lazy" onerror="this.style.opacity='.15'">
       <span class="play" aria-hidden="true">▶</span>
     </button>
@@ -60,14 +60,13 @@ function projectCard(project, index, featured = false) {
 }
 function attachDriveVideoHandlers(container) {
   container.querySelectorAll(".thumb[data-id]").forEach(button =>
-    button.addEventListener("click", () =>
-      openVideo(
-        button.dataset.id,
-        button.dataset.title,
-        "drive",
-        button.dataset.orientation || "landscape"
-      )
-    )
+    button.addEventListener("click", () => {
+      if (button.dataset.youtubeId) {
+        openVideo(button.dataset.youtubeId, button.dataset.title, "youtube", button.dataset.orientation || "landscape");
+      } else {
+        openVideo(button.dataset.id, button.dataset.title, "drive", button.dataset.orientation || "landscape");
+      }
+    })
   );
 }
 
