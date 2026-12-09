@@ -1,13 +1,13 @@
 const projects = [
-  {title:"Motion Graphics Showcase",category:"Marketing & UGC",type:"Motion Graphics",id:"1AC5g2gVyAzDTTNMeX5pozDOke_PpwOAQ"},
-  {title:"Brand Marketing Video",category:"Marketing & UGC",type:"Marketing Video",id:"1PMs4ag3bWoUuD67SFjkXzpzLrrIT50Gt"},
+  {title:"Motion Graphics Showcase",category:"Marketing & UGC",type:"Motion Graphics",id:"1AC5g2gVyAzDTTNMeX5pozDOke_PpwOAQ",youtubeId:"-QwkwshJV_c"},
+  {title:"Brand Marketing Video",category:"Marketing & UGC",type:"Marketing Video",id:"1PMs4ag3bWoUuD67SFjkXzpzLrrIT50Gt",youtubeId:"by90cYWzLqE"},
   {title:"Marketing Campaign Video",category:"Marketing & UGC",type:"Marketing Video",id:"1ODjY8ti2oP5ukcFAgetpMdVCH5n3KeIo"},
-  {title:"Commercial Campaign Edit",category:"Marketing & UGC",type:"Commercial Edit",id:"1uNroXhXzm9mBEhojqfpFiElzotSlkZuh"},
-  {title:"Commercial Promotional Video",category:"Marketing & UGC",type:"Commercial Edit",id:"18H5ahyhk0mpRVglbJa2CTAIfZ0aVN-Rh"},
-  {title:"BAIC Automotive Commercial",category:"Automotive",type:"Automotive Commercial",id:"1w3nQW4XlAAwfU43AK-vB9lOuRdWewh4N"},
-  {title:"Automotive Storytelling Reel",category:"Automotive",type:"Automotive Reel",id:"1s2-d9taKbEjVim5l29E80HgwQSOwX_2N"},
-  {title:"Physiotherapy – Clinic Introduction",category:"Medical & Lifestyle",type:"Medical Video",id:"18vcgeWGcvyt6OhSNdmyzXy6IJPPFSIvF",youtubeId:"CdisoZ76bSY"},
-  {title:"Fitness Video Edit",category:"Medical & Lifestyle",type:"Fitness Video",id:"1VVsd3ou-KZEFamRKk26uYSsrPBK_owG8"}
+  {title:"Commercial Campaign Edit",category:"Marketing & UGC",type:"Commercial Edit",id:"1uNroXhXzm9mBEhojqfpFiElzotSlkZuh",youtubeId:"HE93Ny9zgFw"},
+  {title:"Commercial Promotional Video",category:"Marketing & UGC",type:"Commercial Edit",id:"18H5ahyhk0mpRVglbJa2CTAIfZ0aVN-Rh",youtubeId:"q1iuG0E_60E"},
+  {title:"BAIC Automotive Commercial",category:"Automotive",type:"Automotive Commercial",id:"1w3nQW4XlAAwfU43AK-vB9lOuRdWewh4N",youtubeId:"kp7Op3uZEQg"},
+  {title:"Automotive Storytelling Reel",category:"Automotive",type:"Automotive Reel",id:"1s2-d9taKbEjVim5l29E80HgwQSOwX_2N",youtubeId:"bvNe1I7sxtE"},
+  {title:"Physiotherapy – Clinic Introduction",category:"Medical & Lifestyle",type:"Medical Video",id:"18vcgeWGcvyt6OhSNdmyzXy6IJPPFSIvF",youtubeId:"tkUqFpFELgk"},
+  {title:"Fitness Video Edit",category:"Medical & Lifestyle",type:"Fitness Video",id:"1VVsd3ou-KZEFamRKk26uYSsrPBK_owG8",youtubeId:"TsZrOoFBa6U"}
 ];
 
 const longFormVideos = [
