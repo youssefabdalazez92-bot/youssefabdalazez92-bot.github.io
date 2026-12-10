@@ -7,7 +7,8 @@ const projects = [
   {title:"BAIC Automotive Commercial",category:"Automotive",type:"Automotive Commercial",id:"1w3nQW4XlAAwfU43AK-vB9lOuRdWewh4N",youtubeId:"kp7Op3uZEQg"},
   {title:"Automotive Storytelling Reel",category:"Automotive",type:"Automotive Reel",id:"1s2-d9taKbEjVim5l29E80HgwQSOwX_2N",youtubeId:"bvNe1I7sxtE"},
   {title:"Physiotherapy – Clinic Introduction",category:"Medical & Lifestyle",type:"Medical Video",id:"18vcgeWGcvyt6OhSNdmyzXy6IJPPFSIvF",youtubeId:"tkUqFpFELgk"},
-  {title:"Fitness Video Edit",category:"Medical & Lifestyle",type:"Fitness Video",id:"1VVsd3ou-KZEFamRKk26uYSsrPBK_owG8",youtubeId:"TsZrOoFBa6U"}
+  {title:"Fitness Video Edit",category:"Medical & Lifestyle",type:"Fitness Video",id:"1VVsd3ou-KZEFamRKk26uYSsrPBK_owG8",youtubeId:"TsZrOoFBa6U"},
+  {title:"Credit Card Commercial",category:"Marketing & UGC",type:"Commercial Video",id:"1X6TKi6jBfxqdAJKYtoyc86-Q0GoONlMz",youtubeId:"7btjIPgjuyY"}
 ];
 
 const longFormVideos = [
@@ -23,9 +24,9 @@ const grid = document.getElementById("projects");
 const featuredGrid = document.getElementById("featured-projects");
 const longFormGrid = document.getElementById("long-form-projects");
 const featuredIds = [
-  "18vcgeWGcvyt6OhSNdmyzXy6IJPPFSIvF",
+  "1X6TKi6jBfxqdAJKYtoyc86-Q0GoONlMz",
   "1w3nQW4XlAAwfU43AK-vB9lOuRdWewh4N",
-  "1AC5g2gVyAzDTTNMeX5pozDOke_PpwOAQ"
+  "18vcgeWGcvyt6OhSNdmyzXy6IJPPFSIvF"
 ];
 const modal = document.getElementById("modal");
 const player = document.getElementById("player");
